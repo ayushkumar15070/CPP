@@ -14,6 +14,8 @@ int main(){
 
     int x = 23;
     int y = 45;
-    cout << add(x, y);
+    cout << add(x, y) << endl;
+
+    cout << "Hello another world";
     return 0;
 }
