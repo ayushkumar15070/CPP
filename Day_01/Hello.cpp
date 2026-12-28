@@ -16,6 +16,12 @@ int main(){
     int y = 45;
     cout << add(x, y) << endl;
 
-    cout << "Hello another world";
+    cout << "Hello another world \n";
+
+    // adding the new line this one is the comment which won't get executed when we run the program
+
+    cout << "Hello another time \n";
+    // we can use \n as well as the endl following << this operator 
+    cout << "Hello another time world" << endl;
     return 0;
 }
