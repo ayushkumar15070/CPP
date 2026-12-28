@@ -23,5 +23,9 @@ int main(){
     cout << "Hello another time \n";
     // we can use \n as well as the endl following << this operator 
     cout << "Hello another time world" << endl;
+
+    int num1 = 121212;
+
+    cout << num1;
     return 0;
 }
